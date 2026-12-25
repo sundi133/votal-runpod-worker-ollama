@@ -1,4 +1,4 @@
-ARG OLLAMA_VERSION=0.40.25
+ARG OLLAMA_VERSION=0.40.26
 
 # ─── Base image with Ollama pre-installed ─────────────────────────
 FROM ollama/ollama:${OLLAMA_VERSION}
